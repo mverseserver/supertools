@@ -1,0 +1,23 @@
+name: SuperTools
+version: 1.0.0
+main: id.dejed.supertools.SuperTools
+api-version: '1.21'
+description: Super Pickaxe (3x3), Super Shovel (3x3), Auto Crops Hoe with timer
+author: DejedGanteng
+
+commands:
+  supertools:
+    description: SuperTools main command
+    aliases: [st]
+    usage: /supertools <give|reload> [player] [pickaxe|shovel|hoe]
+
+permissions:
+  supertools.give:
+    description: Allow giving super tools
+    default: op
+  supertools.reload:
+    description: Reload config
+    default: op
+  supertools.use:
+    description: Use super tools
+    default: true

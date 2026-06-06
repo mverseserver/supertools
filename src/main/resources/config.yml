@@ -1,0 +1,50 @@
+# SuperTools Configuration
+# by DejedGanteng
+
+# Duration for all tools in seconds (default: 2 days = 172800s)
+tool-duration: 172800
+
+# Super Pickaxe Settings
+pickaxe:
+  name: "&b⛏ Super Pickaxe"
+  lore:
+    - "&7Hancurkan 3x3 blok di depanmu!"
+    - "&8▸ &fDurasi: &e{time}"
+    - "&8▸ &7Unbreakable & Tahan Lama"
+  material: DIAMOND_PICKAXE
+
+# Super Shovel Settings
+shovel:
+  name: "&a⚒ Super Shovel"
+  lore:
+    - "&7Gali 3x3 blok di depanmu!"
+    - "&8▸ &fDurasi: &e{time}"
+    - "&8▸ &7Unbreakable & Tahan Lama"
+  material: DIAMOND_SHOVEL
+
+# Auto Crops Hoe Settings
+hoe:
+  name: "&6🌾 Auto Crops Hoe"
+  lore:
+    - "&7Hancurkan crops & tanam ulang otomatis!"
+    - "&8▸ &fDurasi: &e{time}"
+    - "&8▸ &7Unbreakable & Tahan Lama"
+  material: DIAMOND_HOE
+
+# Crops that will be auto-replanted
+# Format: MATERIAL: SEED_MATERIAL
+crops:
+  WHEAT: WHEAT_SEEDS
+  CARROTS: CARROT
+  POTATOES: POTATO
+  BEETROOTS: BEETROOT_SEEDS
+  NETHER_WART: NETHER_WART
+
+# Radius for auto crops (blocks around broken crop)
+crops-radius: 2
+
+# Message when tool expires
+expire-message: "&cAlat &e{name} &ckamu sudah kedaluwarsa dan menghilang!"
+
+# Should tool disappear when time runs out?
+delete-on-expire: true
